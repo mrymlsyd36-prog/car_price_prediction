@@ -1,0 +1,23 @@
+{
+  "best_model": "Gradient Boosting",
+  "models": [
+    {
+      "Model": "Ridge Regression",
+      "MAE": 1476.82,
+      "RMSE": 1915.85,
+      "R2": 0.9654
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 1653.06,
+      "RMSE": 2147.96,
+      "R2": 0.9565
+    },
+    {
+      "Model": "Gradient Boosting",
+      "MAE": 1456.75,
+      "RMSE": 1853.29,
+      "R2": 0.9676
+    }
+  ]
+}
